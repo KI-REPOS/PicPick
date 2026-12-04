@@ -221,12 +221,6 @@ Tests use synthetic images and temporary project directories; they do not
 require a photo library or network downloads. GPU inference and complete
 clean-machine packaging are not certified.
 
-Project documentation:
-
-- [Architecture and decisions](./docs/ARCHITECTURE.md)
-- [V2 specification](./docs/SPEC_V2.md)
-- [Scoring roadmap](./docs/SCORING_ROADMAP.md)
-- [Project progress](./docs/PROGRESS.md)
 
 ## Current limitations
 

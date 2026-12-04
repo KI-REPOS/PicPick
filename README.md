@@ -237,5 +237,3 @@ clean-machine packaging are not certified.
   be evaluated for the exact machine and assets; they are not guaranteed by the
   model citations above.
 
-See [project progress](./docs/PROGRESS.md) for the latest implementation and
-verification record.

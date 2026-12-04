@@ -1,0 +1,3 @@
+# Install PicPick and its core dependencies from the repository root.
+# The dependency list is maintained in pyproject.toml to avoid duplication.
+-e .

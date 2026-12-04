@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "picpick"
+version = "0.1.0"
+description = "Local-first photo culling and curation app."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "pillow",
+  "fastapi",
+  "uvicorn",
+  "pydantic",
+  "tqdm",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest",
+  "httpx",
+]
+ml = [
+  # Heavy ML dependencies intentionally left unpinned until verified in this environment.
+  "torch",
+  "open_clip_torch",
+  "scikit-learn",
+  "tensorflow",
+  "tensorflow-hub",
+]
+face = [
+  "insightface",
+  "mediapipe>=1.2.3",
+  "opencv-python",
+]
+index = [
+  "onnxruntime-gpu",
+  "faiss-cpu",
+]
+desktop = [
+  "pywebview",
+]
+
+[project.scripts]
+picpick = "picpick.app:main"
+
+[tool.setuptools.packages.find]
+include = ["picpick*"]
+exclude = ["legacy*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-q"

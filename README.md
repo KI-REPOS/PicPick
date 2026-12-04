@@ -33,13 +33,13 @@ The screenshots show the Studio interface without any client photos.
 <details>
 <summary>Studio home</summary>
 
-![PicPick Studio home screen](./docs/screenshots/studio-home.png)
+![PicPick Studio home screen](./screenshots/studio-home.png)
 </details>
 
 <details>
 <summary>Processing options and anonymous face-group tools</summary>
 
-![PicPick processing options](./docs/screenshots/studio-processing.png)
+![PicPick processing options](./screenshots/studio-processing.png)
 </details>
 
 ## Install
